@@ -1,4 +1,4 @@
-16.1
+16.3
 - ZMIENIONO MODEL Z DARMOWEGO NA SUBSKRYBCJĘ 12EUR/mies.
 - Nowa zakładka Przypomnienia (automatyczna wysyłka maili przez Outlook o wybranej dacie i godzinie)
 - Dodano pole Login / Użytkownik oraz przycisk Kopiuj Login w Menadżerze Haseł
