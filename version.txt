@@ -1,0 +1,8 @@
+16.1
+- ZMIENIONO MODEL Z DARMOWEGO NA SUBSKRYBCJĘ 12EUR/mies.
+- Nowa zakładka Przypomnienia (automatyczna wysyłka maili przez Outlook o wybranej dacie i godzinie)
+- Dodano pole Login / Użytkownik oraz przycisk Kopiuj Login w Menadżerze Haseł
+- Dodano obsługę faktur FV i FVK oraz ignorowanie sekcji Dokumenty powiązane w DocRename
+- Dodano wykrywanie języka [PL/EN/DE/IT] w nazwach plików ZO, ofert i faktur
+- Dodano parser niemieckich sit (DE -> EN) w Inteligentnym Tłumaczu
+- Odświeżono wygląd paska bocznego i kart
